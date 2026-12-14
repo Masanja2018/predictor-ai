@@ -1,0 +1,6 @@
+{
+  "name": "PREDICTOR AI",
+  "description": "Multi-sport statistical prediction, explainable machine learning, and historical backtesting platform for Football, Basketball, and Tennis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
