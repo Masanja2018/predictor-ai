@@ -76,7 +76,7 @@ async function executeLiveResponsiveDomCheck(): Promise<{
     openDrawerBtn.click();
     await new Promise((r) => setTimeout(r, 60));
     const closeDrawerBtn = document.querySelector<HTMLButtonElement>('button[aria-label="Close navigation"]');
-    const drawerNavBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('aside nav button'));
+    const drawerNavBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('[role="dialog"][aria-label="Mobile navigation"] nav button'));
     const allDrawerTallEnough = drawerNavBtns.length >= 8 && drawerNavBtns.every((b) => b.getBoundingClientRect().height >= 40);
     if (closeDrawerBtn && allDrawerTallEnough) {
       assertionsPassed++;
