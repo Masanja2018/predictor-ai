@@ -11,3 +11,7 @@ data/*.db*
 data/backups
 *.log
 .DS_Store
+*-backup-*.json
+predictor-ai-backup-*.json
+*.pem
+*.key
